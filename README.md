@@ -1,2 +1,2 @@
 # Merope
-Atelier
+Merope Rising Atelier
